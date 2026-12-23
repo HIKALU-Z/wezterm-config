@@ -16,7 +16,7 @@ return {
 
     -- background
     -- window_background_opacity = 1.00,
-    window_background_opacity = 0.85,
+    window_background_opacity = 0.8,
     win32_system_backdrop = "Acrylic",
     -- window_background_gradient = {
     --     colors = {"#85ab7d", "#77116f"},
@@ -33,19 +33,18 @@ return {
         }
     }, {
         source = {
-            Color = "#222436"
+            Color = "#16161e"
         },
         height = "100%",
         width = "100%",
-        -- opacity = 0.95
-        opacity = 0.97
+        opacity = 0.9
     }},
-
     -- scrollbar
     enable_scroll_bar = false,
     min_scroll_bar_height = "1cell",
     colors = {
         -- scrollbar_thumb = "#34354D"
+        background = "#1a1b26",
         scrollbar_thumb = "#767678"
     },
 
@@ -59,6 +58,7 @@ return {
 
     -- cursor
     default_cursor_style = "BlinkingBlock",
+    -- default_cursor_style = "SteadyBar",
     cursor_blink_ease_in = "Constant",
     cursor_blink_ease_out = "Constant",
     cursor_blink_rate = 700,
@@ -73,20 +73,20 @@ return {
     initial_cols = 120,
     initial_rows = 30,
     window_padding = {
-        left = 5,
-        right = 5,
+        left = 12,
+        right = 12,
         top = 10,
         bottom = 10
     },
     window_close_confirmation = "AlwaysPrompt",
     window_frame = {
-        active_titlebar_bg = "#0F2536",
-        inactive_titlebar_bg = "#0F2536",
+        active_titlebar_bg = "#16161e",
+        inactive_titlebar_bg = "#16161e",
         -- active_titlebar_fg = "#000",
         -- inactive_titlebar_fg = "#000",
         -- Hikalu 自添加
-        border_left_width = "0.25cell",
-        border_right_width = "0.25cell",
+        border_left_width = 0,
+        border_right_width = 0,
         border_bottom_height = "0.125cell",
         border_top_height = "0.125cell",
         border_left_color = border_color,
@@ -95,7 +95,7 @@ return {
         border_top_color = border_color
     },
     inactive_pane_hsb = {
-        saturation = 1.0,
-        brightness = 1.0
+        saturation = 0.75,
+        brightness = 0.85
     }
 }

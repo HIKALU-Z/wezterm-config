@@ -37,7 +37,7 @@ return {
         },
         height = "100%",
         width = "100%",
-        opacity = 0.9
+        opacity = 0.95
     }},
     -- scrollbar
     enable_scroll_bar = false,
